@@ -1,7 +1,9 @@
 export type Award = { year: string; title: string; org: string };
 
-/** Single source of truth — keep Hero / counters in sync with this list. */
+/** Single source of truth for listed achievements. */
 export const awards: Award[] = [
+  { year: '2026', title: 'Rank 13 / 500 - VinUni Datathon', org: 'VinUniversity (VinUni)' },
+  { year: '2026', title: 'Rank 5 - HBAAC Hackathon', org: 'HUST' },
   { year: '2025', title: 'Rank 3 - CodeFest', org: 'FPT University' },
   { year: '2023', title: 'IELTS 6.0', org: 'British Council' },
   { year: '2022', title: '2nd Prize - Young Informatics Contest', org: 'Quảng Ninh Province' },

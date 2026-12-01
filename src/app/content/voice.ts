@@ -5,7 +5,7 @@
 
 import { AWARDS_COUNT } from '../data/awards';
 
-export const PROJECT_COUNT = 6;
+export const PROJECT_COUNT = 5;
 
 export const portfolioStats = {
   awardsListed: AWARDS_COUNT,
@@ -28,13 +28,3 @@ export const beliefs = [
   'Trade-offs get written down: what we ship, what we defer, what we verify next.',
 ] as const;
 
-export const heroPhrases = [
-  'HUST · SoICT - ship what you can own.',
-  'Backend, DL/CV, cloud - one thread from data to deploy.',
-  'Constraints first: who uses it, latency, cost, and what breaks.',
-  thesisLine,
-] as const;
-
-/** Hero ticker: real anchors only (no decorative city list). */
-export const heroTickerText =
-  'HUST · SoICT · B.Sc. IT 2023–2027 · Python · PyTorch · Django · DRF · Supabase · AWS · OpenCV · LangGraph · PostgreSQL · github.com/m1nhb1ee · ';

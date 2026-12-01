@@ -1,7 +1,15 @@
 import hustLogo from '../../assets/logohust.png';
 import halongLogo from '../../assets/logo_chuyenhalong.jpg';
+import vinuniLogo from '../../assets/vinuni.png';
 
 const education = [
+  {
+    logo: vinuniLogo,
+    degree: 'AI in Action',
+    school: 'VinUniversity (VinUni)',
+    period: 'Apr 2026 - Aug 2026',
+    note: 'Graduated with excellence.',
+  },
   {
     logo: hustLogo,
     degree: 'B.Sc. Information Technology',
@@ -20,24 +28,23 @@ const education = [
 
 export function Education() {
   return (
-    <section id="education" className="section-shell">
-      <div className="section-label">Education</div>
-      <div className="section-title">Academic <em>Journey</em> and educational <em>development</em> </div>
+    <div className="background-column">
+      <h3 className="subsection-title">Education</h3>
       <div className="education-list">
-        {education.map((e, i) => (
-          <div key={i} className="edu-card">
-            <div className="edu-icon edu-icon-logo">
-              <img src={e.logo} alt={`${e.school} logo`} loading="lazy" />
+        {education.map((item, index) => (
+          <div key={index} className="edu-card">
+            <div className="edu-logo-slot">
+              {item.logo && <img className="edu-logo" src={item.logo} alt="" loading="lazy" />}
             </div>
             <div>
-              <div className="edu-degree">{e.degree}</div>
-              <div className="edu-school">{e.school}</div>
-              <div className="edu-date">{e.period}</div>
-              <div className="edu-note">{e.note}</div>
+              <div className="edu-degree">{item.degree}</div>
+              <div className="edu-school">{item.school}</div>
+              <div className="edu-date">{item.period}</div>
+              <div className="edu-note">{item.note}</div>
             </div>
           </div>
         ))}
       </div>
-    </section>
+    </div>
   );
 }
